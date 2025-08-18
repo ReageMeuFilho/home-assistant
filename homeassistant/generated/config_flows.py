@@ -37,6 +37,7 @@ FLOWS = {
         "airgradient",
         "airly",
         "airnow",
+        "airpatrol",
         "airos",
         "airq",
         "airthings",
