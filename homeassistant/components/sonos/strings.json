@@ -197,6 +197,16 @@
     "get_queue": {
       "name": "Get queue",
       "description": "Returns the contents of the queue."
+    },
+    "set_group_volume": {
+      "name": "Set group volume",
+      "description": "Set the volume for the Sonos group of the targeted player.",
+      "fields": {
+        "volume_level": {
+          "name": "Volume level",
+          "description": "Normalized volume between 0.0 and 1.0."
+        }
+      }
     }
   },
   "exceptions": {
