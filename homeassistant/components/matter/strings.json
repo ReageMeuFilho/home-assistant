@@ -94,6 +94,12 @@
       },
       "dishwasher_alarm_door": {
         "name": "Door alarm"
+      },
+      "valve_fault_blocked": {
+        "name": "Valve blocked"
+      },
+      "valve_fault_leaking": {
+        "name": "Valve leaking"
       }
     },
     "button": {
@@ -206,6 +212,9 @@
       },
       "led_indicator_intensity_on": {
         "name": "LED on intensity"
+      },
+      "valve_configuration_and_control_default_open_duration": {
+        "name": "Default open duration"
       }
     },
     "light": {
